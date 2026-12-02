@@ -12,7 +12,7 @@ The ansible scripts in this repository have been tested only on Debian 13 (trixi
 
 You will need at most the following ressources:
 - an SSH connection as a priviledged user to the remote server
-- Ansible >=12.2.0 with Python >3.9 installed on your local machine. See [the documentation](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#installing-ansible-on-specific-operating-systems) for your operating system.
+- Ansible >=15 with Python >=3.13 installed on your local machine. See [the documentation](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#installing-ansible-on-specific-operating-systems) for your operating system.
 
 Then, duplicate the file `vps.yaml` in the `inventories` folder and modifiy it to match your needs.
 
