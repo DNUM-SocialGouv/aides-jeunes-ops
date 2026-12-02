@@ -19,9 +19,11 @@
       ansible.builtin.command:
         cmd: python3 -m venv --clear /opt/venv
         creates: /opt/venv/lib/python{{ ansible_facts.python.version.major }}.{{ ansible_facts.python.version.minor }}
+    # Même version que requirements.txt (CI) : sans version fixée, le serveur
+    # changerait de version majeure à la première synchronisation venue.
     - name: Install ansible in the virtual environment
       ansible.builtin.pip:
-        name: ansible
+        name: ansible==15.1.0
         virtualenv: /opt/venv
     - name: Force git HTTP transport to HTTP/1.1
       community.general.git_config:
